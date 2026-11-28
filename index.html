@@ -315,7 +315,7 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
 
 /* Numbers band */
 .numbers { background: var(--ink); color: var(--stock); }
-.numbers .wrap { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); padding-block: 44px; }
+.numbers .wrap { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); padding-block: 44px; }
 .num { padding: 6px 22px; border-left: 3px solid #3A3532; }
 .num:first-child { border-left: 0; padding-left: 0; }
 .num b { display: block; font: 900 clamp(56px, 7vw, 92px)/.85 var(--stencil); color: var(--stock); font-variant-numeric: tabular-nums; }
@@ -865,7 +865,7 @@ img, video { -webkit-user-drag: none; user-select: none; -webkit-touch-callout: 
           <a class="btn line" href="#story">Our story</a>
           <a class="btn line" href="#team">The team</a>
         </div>
-        <div class="meta">Est. Cardiff · University of South Wales</div>
+        <div class="meta">Est. Cardiff · 2026</div>
         <div class="hint">Psst. Click anywhere on the page.</div>
       </div>
       <div class="badge">
@@ -897,9 +897,8 @@ img, video { -webkit-user-drag: none; user-select: none; -webkit-touch-callout: 
   <section class="numbers" aria-label="Studio in numbers">
     <div class="wrap">
       <div class="num"><b>200+</b><span>Check-ins to the build</span></div>
-      <div class="num"><b>7+</b><span>Online playtests at uni</span></div>
+      <div class="num"><b>7+</b><span>Online playtests</span></div>
       <div class="num"><b>10+</b><span>Abilities built</span></div>
-      <div class="num"><b id="days">27</b><span>Days to hand-in</span></div>
     </div>
   </section>
 
@@ -948,11 +947,10 @@ img, video { -webkit-user-drag: none; user-select: none; -webkit-touch-callout: 
           </div>
         </article>
         <div class="gz-grid">
-          <article class="gz-story"><span class="gz-kick">Cardiff &middot; 10 Nov 2026</span><h4>Our uni test setup goes wired</h4><p>We've played online at uni since October over a phone hotspot. This time we wired it through a five-port switch for a steadier connection, and worked out what a fully local setup on campus needs.</p></article>
           <article class="gz-story"><span class="gz-kick">Cardiff &middot; 19 Oct 2026</span><h4>All change for production</h4><p>Two of our pitch team moved on to another project just as production started, and three new faces joined: Xabi on audio, Lynnisha on art and Betsy on effects. Dafydd took on level design.</p></article>
           <article class="gz-story"><span class="gz-kick">Cardiff &middot; 16 Oct 2026</span><h4>Shady Shipping wins the pitch</h4><p>We pitched two games to the panel: DEADLOAD, a 1v1 tactical thriller, and Shady Shipping. The courier won, and went into full production.</p></article>
           <article class="gz-story"><span class="gz-kick">Cardiff &middot; 11 Oct 2026</span><h4>Two prototypes in two weeks</h4><p>Before the pitch we built both games for real: DEADLOAD's helmet cam and shootable pillars, then Shady's chases, bumper net, collapsing scaffolds and balloon-popping pedestrians.</p></article>
-          <article class="gz-story"><span class="gz-kick">Cardiff &middot; 2 Oct 2026</span><h4>Four uni PCs, one online game</h4><p>We hosted our game server off campus and got four uni PCs into one online game for the first time. Then we wrote the whole setup up as a guide for future students.</p></article>
+          <article class="gz-story"><span class="gz-kick">Cardiff &middot; 2 Oct 2026</span><h4>Four PCs, one online game</h4><p>We got four PCs into one online game for the first time.</p></article>
           <article class="gz-story"><span class="gz-kick">Cardiff &middot; 21 Sept 2026</span><h4>Four ideas in, two out</h4><p>An oil rig survival horror, a soul-extraction hunt, DEADLOAD and a parcel chase. Two made the shortlist, and the parcel chase became Shady Shipping.</p></article>
         </div>
       </div>
@@ -983,7 +981,7 @@ img, video { -webkit-user-drag: none; user-select: none; -webkit-touch-callout: 
             <div class="job-head"><span class="job-n">Job 02</span><span class="when">Year 2</span></div>
             <div class="job-title"><h3>STARCADE</h3><span class="jstamp closed">Closed</span></div>
             <p class="charge"><b>Charge:</b> running an arcade for aliens. The aliens have not been questioned.</p>
-            <p class="notes">Abdullah and Dafydd went undercover in a 20-person outfit and learned to build systems a whole crew can work on at once. Officially: a uni project. Unofficially: training for something with a lot more vans. Ieuan&rsquo;s whereabouts during this job: <span class="redact" aria-label="redacted">classified</span>. Ieuan&rsquo;s alibi: also <span class="redact" aria-label="redacted">classified</span>.</p>
+            <p class="notes">Abdullah and Dafydd went undercover in a 20-person outfit and learned to build systems a whole crew can work on at once. Secretly: training for something with a lot more vans. Ieuan&rsquo;s whereabouts during this job: <span class="redact" aria-label="redacted">classified</span>. Ieuan&rsquo;s alibi: also <span class="redact" aria-label="redacted">classified</span>.</p>
             <div class="who"><b>Known members:</b> Made with the STARCADE team (all 20 deny everything)</div>
             <div class="outs"><span class="ev">Evidence:</span><a class="out" href="https://ryanno.itch.io/starcade" target="_blank" rel="noopener">Play it on itch.io &#8599;</a><a class="out" href="https://www.youtube.com/watch?v=g1Z5qt83vK8" target="_blank" rel="noopener">Watch the trailer &#8599;</a><a class="out" href="https://www.abdullahabduljabbar.com/starcade" target="_blank" rel="noopener">Abdullah&rsquo;s case study &#8599;</a></div>
           </div>
@@ -994,7 +992,7 @@ img, video { -webkit-user-drag: none; user-select: none; -webkit-touch-callout: 
             <div class="job-head"><span class="job-n">Job 03</span><span class="when">Year 3 &middot; Now</span></div>
             <div class="job-title"><h3>Shady Shipping</h3><span class="jstamp ongoing">Ongoing</span></div>
             <p class="charge"><b>Charge:</b> smuggling, speeding, and popping a worrying number of balloons</p>
-            <p class="notes">Everything from the earlier jobs, in one online chase game. Built and playtested every week, in plain sight, at a university. Still running, even though its Kingpin is officially dead. Someone is still checking in code under his name.</p>
+            <p class="notes">Everything from the earlier jobs, in one online chase game. Built and playtested every week, in plain sight, in Cardiff. Still running, even though its Kingpin is officially dead. Someone is still checking in code under his name.</p>
             <div class="who"><b>Known members:</b> Abdullah (deceased?) &middot; Dafydd &middot; Ieuan, and the wider crew</div>
             <div class="outs"><span class="ev">Evidence:</span><a class="out" href="shadyshipping.html">The game &#8599;</a></div>
           </div>
@@ -1051,10 +1049,6 @@ img, video { -webkit-user-drag: none; user-select: none; -webkit-touch-callout: 
   var cb = document.getElementById('closeTrailer'); if (cb) cb.addEventListener('click', closeTv);
   tv.addEventListener('click', function (e) { if (e.target === tv) closeTv(); });
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !tv.hidden) closeTv(); });
-
-  // Days to hand-in
-  var d = document.getElementById('days');
-  if (d) { var left = Math.ceil((new Date(2026, 11, 11) - new Date()) / 86400000); d.textContent = Math.max(left, 0); }
 
   // Then and now
   var cmp = document.getElementById('compare'), cut = document.getElementById('cut');
