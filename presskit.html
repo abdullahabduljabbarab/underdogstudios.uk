@@ -79,6 +79,7 @@ ul.team span { font: 500 13px/1.4 var(--mono); color: var(--faded); text-transfo
 .note { font: 500 13px/1.5 var(--mono); color: var(--faded); margin-top: 18px; max-width: 70ch; }
 footer { border-top: 4px solid var(--ink); background: var(--ink); color: var(--stock); }
 footer .wrap { padding-block: 22px; font: 500 13px/1.5 var(--mono); display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+footer .fl { display: flex; gap: 20px; flex-wrap: wrap; }
 @media (max-width: 860px) { .hero, .cols { grid-template-columns: 1fr; } .top nav { display: none; } }
 </style>
 </head>
@@ -127,7 +128,7 @@ footer .wrap { padding-block: 22px; font: 500 13px/1.5 var(--mono); display: fle
     <div class="contact"><button type="button" class="reveal" data-u="abdullaameedab" data-d="gmail.com">Reveal press email</button><a href="https://discord.com/invite/underdogstudios" target="_blank" rel="noopener">Join our Discord ↗</a></div>
   </div></section>
 </main>
-<footer><div class="wrap"><span>underdogstudios.uk · © 2026 Underdog Studios</span><a href="index.html">Back to the studio</a></div></footer>
+<footer><div class="wrap"><span>underdogstudios.uk · © 2026 Underdog Studios</span><span class="fl"><a href="privacy.html">Privacy</a><a href="contact.html">Contact</a><a href="index.html">Back to the studio</a></span></div></footer>
 <script>
 document.querySelectorAll('.reveal').forEach(function (b) {
   b.addEventListener('click', function () {

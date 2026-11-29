@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="only light">
+<title>Contact · Underdog Studios</title>
+<meta name="description" content="How to contact Underdog Studios: press, creators with a copyright claim question, privacy questions, and general.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Underdog Studios">
+<meta property="og:title" content="Contact Underdog Studios">
+<meta property="og:description" content="How to contact Underdog Studios: press, creators with a copyright claim question, privacy questions, and general.">
+<meta property="og:url" content="https://underdogstudios.uk/contact.html">
+<meta property="og:image" content="https://underdogstudios.uk/media/og/shadyshipping.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="theme-color" content="#B11C26">
+<link rel="icon" type="image/png" href="media/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Stencil+Display:wght@900&family=Big+Shoulders+Display:wght@800&family=IBM+Plex+Sans+Condensed:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap">
+<style>
+:root { --stock: #ECE6D8; --stock-2: #E2DACA; --ink: #121010; --crimson: #B11C26; --faded: #6B645A; color-scheme: only light;
+  --stencil: "Big Shoulders Stencil Display", Impact, sans-serif; --head: "Big Shoulders Display", Impact, sans-serif;
+  --body: "IBM Plex Sans Condensed", "Arial Narrow", sans-serif; --mono: "IBM Plex Mono", Consolas, monospace; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--stock); color: var(--ink); font: 400 18px/1.6 var(--body); }
+a { color: inherit; }
+.wrap { max-width: 1180px; margin: 0 auto; padding: 0 max(16px, env(safe-area-inset-left, 0px)); }
+.top { border-bottom: 4px solid var(--ink); }
+.top .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-block: 12px; }
+.top a { text-decoration: none; font: 800 18px/1 var(--head); letter-spacing: .08em; text-transform: uppercase; display: flex; align-items: center; gap: 10px; }
+.top img { width: 34px; height: 34px; border-radius: 8px; }
+.top nav { display: flex; gap: 20px; }
+.top nav a:hover { color: var(--crimson); }
+.label { display: block; font: 500 13px/1 var(--mono); letter-spacing: .16em; text-transform: uppercase; color: var(--faded); margin-bottom: 14px; }
+.hero { padding-block: 64px 44px; }
+h1 { margin: 0; max-width: 15ch; font: 900 clamp(52px, 8.5vw, 112px)/.86 var(--stencil); text-transform: uppercase; }
+h1 span { color: var(--crimson); }
+.notice { max-width: 860px; }
+section { border-top: 4px solid var(--ink); padding-block: 40px 30px; }
+p { margin: 0 0 18px; max-width: 64ch; }
+.contact { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; }
+.contact a, .contact button { font: 800 20px/1 var(--head); letter-spacing: .06em; text-transform: uppercase; text-decoration: none; background: var(--stock); color: var(--ink); border: 3px solid var(--ink); padding: 14px 18px; cursor: pointer; overflow-wrap: anywhere; }
+.contact a:hover, .contact button:hover { background: var(--ink); color: var(--stock); }
+footer { border-top: 4px solid var(--ink); background: var(--ink); color: var(--stock); margin-top: 40px; }
+footer .wrap { padding-block: 22px; font: 500 13px/1.5 var(--mono); display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+footer .fl { display: flex; gap: 20px; flex-wrap: wrap; }
+@media (max-width: 860px) { .top nav { display: none; } }
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap"><a href="index.html"><img src="media/favicon.png" alt="">Underdog Studios</a>
+<nav><a href="shadyshipping.html">Shady Shipping</a><a href="wiki/index.html">Design wiki</a><a href="presskit.html">Press kit</a></nav></div></header>
+<main class="wrap">
+  <div class="hero">
+    <span class="label">Contact</span>
+    <h1>Contact <span>Underdog Studios</span></h1>
+  </div>
+
+  <div class="notice">
+  <section>
+    <p>Use this address for press, for creators with a question about a copyright claim, for privacy questions, and for anything else.</p>
+    <div class="contact"><button type="button" class="reveal" data-u="hello" data-d="underdogstudios.uk">Reveal email</button></div>
+  </section>
+  </div>
+</main>
+<footer><div class="wrap"><span>underdogstudios.uk · © 2026 Underdog Studios</span><span class="fl"><a href="presskit.html">Press kit</a><a href="privacy.html">Privacy</a><a href="index.html">Back to the studio</a></span></div></footer>
+<script>
+document.querySelectorAll('.reveal').forEach(function (b) {
+  b.addEventListener('click', function () {
+    var addr = b.getAttribute('data-u') + '@' + b.getAttribute('data-d');
+    var a = document.createElement('a'); a.href = 'mailto:' + addr; a.textContent = addr; b.replaceWith(a);
+  });
+});
+</script>
+</body>
+</html>
