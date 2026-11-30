@@ -200,7 +200,8 @@ main.wrap { min-height: calc(100vh - 130px); }
   .wiki { height: 100%; padding-block: 22px; box-sizing: border-box; }
   .side { position: static; max-height: 100%; }
   .main { height: 100%; overflow-y: auto; scrollbar-width: thin; scrollbar-color: var(--line) transparent; padding-right: 4px; }
-  .foot { display: none; }
+  .foot { flex: none; }
+  .foot .wrap { padding-block: 10px; }
 }
 @media (min-width: 1201px) {
   .main:has(> .duo) { overflow: hidden; }
@@ -336,7 +337,7 @@ img, video { -webkit-user-drag: none; user-select: none; -webkit-touch-callout: 
     </div>
   </div>
 </main>
-<footer class="foot"><div class="wrap">Shady Shipping is in development by Underdog Studios. Numbers on these pages come from our live tuning sheet and can change between builds. <a href="../privacy.html">Privacy</a> <a href="../contact.html">Contact</a></div></footer>
+<footer class="foot"><div class="wrap">Shady Shipping is in development by Underdog Studios. Numbers on these pages come from our live tuning sheet and can change between builds. <a href="../privacy.html">Privacy</a> <a href="../contact.html">Contact</a> <a href="https://discord.com/invite/underdogstudios" target="_blank" rel="noopener">Join our Discord ↗</a> <a href="https://www.tiktok.com/@underdogstudiosuk" target="_blank" rel="noopener">TikTok ↗</a> <a href="https://www.youtube.com/@UnderdogStudiosUK" target="_blank" rel="noopener">YouTube ↗</a></div></footer>
 <script>
 (function () {
   if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
