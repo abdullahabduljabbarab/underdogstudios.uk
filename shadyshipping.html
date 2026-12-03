@@ -359,7 +359,7 @@ img, video { -webkit-user-drag: none; user-select: none; -webkit-touch-callout: 
 @media (max-width: 1100px) { .side-notes { position: static; justify-content: center; flex-wrap: wrap; margin-top: 22px; } }
 @media (max-width: 900px) { .side-notes .flyer { transform: rotate(3deg); } .side-notes .wposter { transform: rotate(-3deg); } }
 
-/* ===== Case UDS-26 props, in the game's own neon night style ===== */
+/* ===== Case UDS-26 props, in the game's own glowing night style ===== */
 .round, .wanted, .feats, .log, .sides { position: relative; }
 .glow-bg { background: radial-gradient(ellipse at 12% 0%, rgba(255,63,164,.16), transparent 50%), radial-gradient(ellipse at 88% 100%, rgba(58,114,255,.22), transparent 55%), var(--night); }
 
@@ -384,7 +384,7 @@ img, video { -webkit-user-drag: none; user-select: none; -webkit-touch-callout: 
 .round .cops-win { background: #121010; color: #EEF2FF; border-left: 6px solid var(--legal); }
 .round .cops-win b { color: var(--legal); }
 
-/* WANTED: parcel tags in each cargo colour, on a neon-lit shelf */
+/* WANTED: parcel tags in each cargo colour, on a glowing shelf */
 .wanted { background: radial-gradient(ellipse at 80% 0%, rgba(166,91,255,.2), transparent 50%), var(--night); }
 .wanted .tier { position: relative; background: #0F1C4D; border: 2px solid var(--c); border-top: 8px solid var(--c); box-shadow: 0 0 34px -8px var(--c), 8px 10px 0 rgba(0,0,0,.4); }
 .wanted .tier::before { content: ""; position: absolute; left: 50%; top: 0; bottom: 0; width: 40px; margin-left: -20px; background: var(--c); opacity: .12; pointer-events: none; z-index: 1; }
@@ -510,7 +510,7 @@ if (!location.hash) {
         <li class="step on-scroll slam" style="--c: var(--illegal)"><b class="num">3</b><h3>Exits open</h3><p>Your first star opens two exits at random. Both sides see them on the radar.</p></li>
         <li class="step on-scroll slam" style="--c: var(--pink)"><b class="num">4</b><h3>Smash out</h3><p>Hit an open exit's barrier at speed to win. More stars, bigger bonus.</p></li>
       </ol>
-      <p class="cops-win on-scroll pop"><b>The police:</b> arrest the van or wreck it and that's a strike. Three strikes and the police win.</p>
+      <p class="cops-win on-scroll pop"><b>The police:</b> arrest the van or wreck it and that's a strike. Two strikes and the police win, or three against three or more cops.</p>
     </div>
   </section>
 
@@ -538,7 +538,7 @@ if (!location.hash) {
           <div class="body">
             <h3>The courier</h3>
             <div class="goal">Deliver dodgy parcels, earn stars, then smash through an exit to escape.</div>
-            <div class="win"><b>You win:</b> escape through an open exit after your first star.<br><b>You lose:</b> three strikes, wrecked or arrested.</div>
+            <div class="win"><b>You win:</b> escape through an open exit after your first star.<br><b>You lose:</b> two strikes, or three against three or more cops, wrecked or arrested.</div>
             <div class="abil"><span>Nitro</span><span>Cloak</span><span>Smoke</span><span>Run-flats</span><span>Scanner</span><span class="soon">Decoy</span><span class="soon">Jammer</span><span class="soon">Oil slick</span></div>
             <small>Pick two abilities before every round. Faded ones are coming soon.</small>
           </div>
@@ -548,7 +548,7 @@ if (!location.hash) {
           <div class="body">
             <h3>The police</h3>
             <div class="goal">Hunt the van, box it in to arrest it, or wreck it. Work as a team.</div>
-            <div class="win"><b>You win:</b> catch the van three times.<br><b>You lose:</b> the van escapes.</div>
+            <div class="win"><b>You win:</b> catch the van twice, or three times with three or more cops.<br><b>You lose:</b> the van escapes.</div>
             <div class="abil"><span>Net</span><span>Spike strip</span><span>Lights out</span><span>Drone</span><span>EMP</span><span class="soon">Tank</span><span class="soon">Roadblock</span><span class="soon">Trace</span></div>
             <small>Every ability has a counter on the other side.</small>
           </div>
@@ -564,7 +564,7 @@ if (!location.hash) {
 
       <div class="feat">
         <div class="media on-scroll pop"><img src="media/busted.jpg" alt=""><video src="media/busted.mp4" poster="media/busted.jpg" autoplay muted loop playsinline aria-label="A BUSTED stamp after an arrest"></video></div>
-        <div><span class="n">01</span><h3>Stop, and you're busted</h3><p>Slow down and an arrest ring opens round the van. A cop who stops inside it with a clear view starts the arrest. Two cops make it faster.</p><ul><li>Three strikes and the police win</li><li>An arrest seizes your parcel</li><li>Speed up to break free</li></ul></div>
+        <div><span class="n">01</span><h3>Stop, and you're busted</h3><p>Slow down and an arrest ring opens round the van. A cop who stops inside it with a clear view starts the arrest. Two cops make it faster.</p><ul><li>Two strikes and the police win, three with three or more cops</li><li>An arrest seizes your parcel</li><li>Speed up to break free</li></ul></div>
       </div>
 
       <div class="feat">
@@ -595,7 +595,7 @@ if (!location.hash) {
       <h2 class="on-scroll skid">From the <i>build</i></h2>
       <p class="log-head">Surveillance log &middot; Subject: the build &middot; Officer on duty: still awake, somehow</p>
       <div class="posts">
-        <article class="post on-scroll pop"><div class="pic"><img src="media/busted.jpg" alt=""></div><div class="body"><span class="date">10 Nov 2026</span><h3>Arrests and three strikes</h3><p>Playtesters said the police gained nothing when the van stopped, so we gave them a way to box it in.</p></div></article>
+        <article class="post on-scroll pop"><div class="pic"><img src="media/busted.jpg" alt=""></div><div class="body"><span class="date">10 Nov 2026</span><h3>Arrests and strikes</h3><p>Playtesters said the police gained nothing when the van stopped, so we gave them a way to box it in.</p></div></article>
         <article class="post on-scroll pop"><div class="pic"><img src="media/ss-smoke2.jpg" alt=""></div><div class="body"><span class="date">9 Nov 2026</span><h3>Drone, EMP and ability feel</h3><p>New police tools, plus shakes and rumble so every ability lands with a thump.</p></div></article>
         <article class="post on-scroll pop"><div class="pic"><img src="media/ss-liveries.jpg" alt=""></div><div class="body"><span class="date">7 Nov 2026</span><h3>The van garage and liveries</h3><p>A new courier garage, three liveries a side, and paint for every part.</p></div></article>
         <article class="post on-scroll pop"><div class="pic"><img src="media/ss-wheel.jpg" alt=""></div><div class="body"><span class="date">2 Nov 2026</span><h3>The lobby and the name wheel</h3><p>A depot to ready up in, a game-show wheel to pick the courier, and two team garages.</p></div></article>
@@ -621,7 +621,7 @@ if (!location.hash) {
       <ul class="diffs on-scroll pop">
         <li><b>The city</b>The rainy prototype town became a full city district in sunset pastels.</li>
         <li><b>The van</b>The plain van became the Shady Shipping van, with armour plates, roof gear and the company sign.</li>
-        <li><b>The rules</b>The shift clock is gone. Arrest rings and three strikes replaced it.</li>
+        <li><b>The rules</b>The shift clock is gone. Arrest rings and strikes replaced it.</li>
         <li><b>The HUD</b>One clock became a job panel, a radar, ability slots and alerts.</li>
       </ul>
     </div>
