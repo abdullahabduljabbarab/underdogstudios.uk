@@ -31,8 +31,7 @@ TEAM
 Abdullah: Lead programmer and architect
 Dafydd: Level designer and generalist
 Ieuan: UI and HUD
-Xabi: Audio
-Lynnisha: Art
+Lynnesha: Art
 Betsy: Effects
 
 CONTACT
